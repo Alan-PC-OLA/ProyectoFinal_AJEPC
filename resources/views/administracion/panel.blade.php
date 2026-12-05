@@ -43,7 +43,6 @@
     </div>
 </div>
 
-<!-- SECCIÓN 1: CONTROL DE USUARIOS Y RESTRICCIÓN POR INFRACCIONES -->
 <div class="tarjeta" style="margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
         <h2 style="margin: 0; font-size: 1.25rem;">Control de Usuarios y Restricción por Infracciones</h2>
@@ -128,7 +127,6 @@
     </div>
 </div>
 
-<!-- SECCIÓN 2: CONSULTA GLOBAL DE PROYECTOS -->
 <div class="tarjeta" style="margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
         <h2 style="margin: 0; font-size: 1.25rem;">Consulta de Todos los Proyectos en la Plataforma</h2>
@@ -188,7 +186,6 @@
     </div>
 </div>
 
-<!-- SECCIÓN 3: CONSULTA GLOBAL DE TODAS LAS TAREAS -->
 <div class="tarjeta" style="margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
         <h2 style="margin: 0; font-size: 1.25rem;">Consulta Global de Todas las Tareas</h2>
@@ -252,7 +249,6 @@
     </div>
 </div>
 
-<!-- SECCIÓN 4: ACTIVIDAD RECIENTE GLOBAL (HISTORIAL) -->
 <div class="tarjeta">
     <h2 style="margin: 0 0 14px; font-size: 1.25rem;">Actividad Reciente del Sistema (Auditoría Global)</h2>
     @if ($historiales->isEmpty())
@@ -279,7 +275,6 @@
     @endif
 </div>
 
-<!-- MODAL PARA RESTRINGIR ACCESO POR INFRACCIONES -->
 <div id="modal-restringir" class="modal-fondo" aria-hidden="true">
     <div class="modal-caja">
         <h3 style="color: var(--rojo);">Restringir acceso a usuario</h3>
